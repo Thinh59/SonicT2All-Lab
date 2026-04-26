@@ -1,0 +1,12 @@
+autogluon
+catboost
+imbalanced-learn
+matplotlib
+scikit-learn
+lightgbm
+numpy
+optuna
+pandas
+seaborn
+torch
+xgboost
